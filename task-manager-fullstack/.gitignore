@@ -1,0 +1,9 @@
+# Root ignores (each of server/ and client/ also has its own .gitignore)
+.DS_Store
+node_modules/
+*.log
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/

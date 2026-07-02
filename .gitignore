@@ -1,0 +1,17 @@
+# Root ignores (each subproject also has its own .gitignore)
+node_modules/
+dist/
+.sst/
+.open-next/
+
+# env / secrets (never commit real values)
+.env
+.env.*
+!.env.example
+
+# logs / os / editor
+*.log
+.DS_Store
+.vscode/
+.idea/
+.claude/
